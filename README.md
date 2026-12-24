@@ -4,6 +4,8 @@
 
 *SikaShield | Gold Coast Digital Shield — independent project by Albert D. Timpo*
 
+**[Try the live concept demo](https://pureafrican-dev.github.io/SikaShield-Showcase/)**
+
 **Status:** Active prototype development. This repository is a public product and architecture overview with an independent interactive concept demonstration; the working implementation remains private.
 
 ## The problem
@@ -25,7 +27,7 @@ It is designed as a complementary guidance platform, not a replacement for exist
 
 ## Interactive concept demo
 
-A standalone, responsive HTML/CSS/JavaScript illustration of the assessment-to-protection-plan workflow is available in [index.html](index.html). [GitHub Pages deployment status](https://github.com/PureAfrican-dev/SikaShield-Showcase/actions/runs/51501891891).
+A standalone, responsive HTML/CSS/JavaScript illustration of the assessment-to-protection-plan workflow is available in [index.html](index.html). **[Open the live interactive demo](https://pureafrican-dev.github.io/SikaShield-Showcase/)** · [Successful Pages deployment](https://github.com/PureAfrican-dev/SikaShield-Showcase/actions/runs/51502001754).
 
 - Select one of three fictional scenarios, toggle five illustrative protections, and see prioritized next steps update immediately.
 - The completion count measures selected checklist items, not a validated risk score. No device, account, or identity protection is verified.
