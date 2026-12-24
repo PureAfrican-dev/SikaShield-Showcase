@@ -4,7 +4,7 @@
 
 *SikaShield | Gold Coast Digital Shield — independent project by Albert D. Timpo*
 
-**Status:** Active prototype development. This repository is a public product and architecture overview; the working implementation remains private.
+**Status:** Active prototype development. This repository is a public product and architecture overview with an independent interactive concept demonstration; the working implementation remains private.
 
 ## The problem
 
@@ -22,6 +22,17 @@ It is designed as a complementary guidance platform, not a replacement for exist
 2. Assessment logic evaluates the responses against defined controls.
 3. The application presents an understandable protection plan with prioritized actions.
 4. The user can use the guidance to make informed security decisions within their existing services.
+
+## Interactive concept demo
+
+A standalone, responsive HTML/CSS/JavaScript illustration of the assessment-to-protection-plan workflow is available in [index.html](index.html). [GitHub Pages deployment status](https://github.com/PureAfrican-dev/SikaShield-Showcase/actions/runs/51501891891).
+
+- Select one of three fictional scenarios, toggle five illustrative protections, and see prioritized next steps update immediately.
+- The completion count measures selected checklist items, not a validated risk score. No device, account, or identity protection is verified.
+- The concept uses only in-page memory with no backend, network requests from the page, external dependencies, credentials, or persistent storage. The hosting provider may log ordinary page requests.
+- To run locally, clone this public showcase repository and open index.html in a browser. No development server or dependency installation is required.
+
+This deliberately simplified demonstration was created for the portfolio and is separate from the private working implementation, its real assessment logic and infrastructure. It is not production software.
 
 ## High-level architecture
 
@@ -68,6 +79,6 @@ My background is in hybrid Microsoft infrastructure, cloud administration and id
 
 ## About this public showcase
 
-This repository contains product documentation only. No proprietary application source, assessment rules, account information, tenant identifiers, API secrets, deployment configurations, production credentials or private repository links are included. It is not a production release or a guarantee of cybersecurity protection.
+This repository contains product documentation and a simplified standalone demonstration built only for the public portfolio. No proprietary application source, private assessment rules, account information, tenant identifiers, API secrets, production deployment configurations, production credentials or private repository links are included. It is not a production release or a guarantee of cybersecurity protection.
 
 [Albert D. Timpo — GitHub](https://github.com/PureAfrican-dev) | [LinkedIn](https://www.linkedin.com/in/alberttimpo/)
