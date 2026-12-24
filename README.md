@@ -6,17 +6,15 @@
 
 **[Try the live concept demo](https://pureafrican-dev.github.io/SikaShield-Showcase/)**
 
-**Status:** Active prototype development. This repository is a public product and architecture overview with an independent interactive concept demonstration; the working implementation remains private.
+**Status:** Prototype in development. The working application is private; this repository contains the public overview and a smaller interactive example.
 
-## The problem
+## Why I'm building SikaShield
 
-Individuals increasingly rely on a mixture of online accounts, devices, cloud services and personal data. After credential compromise or a service breach, it may be difficult to understand what protections are already in place, what is missing, and which action to take first. Enterprise-grade security concepts can feel inaccessible without an administrator or a technical background.
+Working in infrastructure and identity security has made me think about how difficult it can be for someone without a technical background to secure their online accounts. After a breach or suspected compromise, it is not always obvious what to check or which steps to take first.
 
-## Product vision
+I'm building SikaShield to bring some of those security principles to individuals through a guided assessment and a practical protection plan. It is meant to work alongside existing identity providers, password managers and security tools, not replace them or professional incident response.
 
-SikaShield translates practical identity security and Zero Trust principles into approachable, guided steps for individuals. The goal is to help a person understand their security posture, prioritize meaningful improvements, and maintain control of their own digital identity.
-
-It is designed as a complementary guidance platform, not a replacement for existing identity providers, endpoint security, password managers or professional incident response.
+My experience is primarily in systems administration, so this is also a way for me to learn software development with AI assistance: TypeScript, Azure Functions, testing and GitHub workflows.
 
 ## Prototype experience
 
@@ -34,7 +32,7 @@ A standalone, responsive HTML/CSS/JavaScript illustration of the assessment-to-p
 - The concept uses only in-page memory with no backend, network requests from the page, external dependencies, credentials, or persistent storage. The hosting provider may log ordinary page requests.
 - To run locally, clone this public showcase repository and open index.html in a browser. No development server or dependency installation is required.
 
-This deliberately simplified demonstration was created for the portfolio and is separate from the private working implementation, its real assessment logic and infrastructure. It is not production software.
+This AI-assisted public demo is a simplified illustration, separate from the private prototype and its actual assessment logic. It is not production software.
 
 ## High-level architecture
 
@@ -75,12 +73,8 @@ The architecture is a conceptual view of the prototype, not a representation of 
 - Evaluate future integrations for consent, least privilege, secure authentication and data handling.
 - Validate security, privacy and reliability before exposing production services or accepting real user data.
 
-## Why I am building it
-
-My background is in hybrid Microsoft infrastructure, cloud administration and identity security. SikaShield brings that experience into a consumer-focused software project while expanding my knowledge of frontend engineering, serverless backends, architecture, automated testing and secure development practices.
-
 ## About this public showcase
 
-This repository contains product documentation and a simplified standalone demonstration built only for the public portfolio. No proprietary application source, private assessment rules, account information, tenant identifiers, API secrets, production deployment configurations, production credentials or private repository links are included. It is not a production release or a guarantee of cybersecurity protection.
+The private application source, assessment rules, and infrastructure details are not included. SikaShield is still being developed and is not a guarantee that an account or device is secure.
 
 [Albert D. Timpo — GitHub](https://github.com/PureAfrican-dev) | [LinkedIn](https://www.linkedin.com/in/alberttimpo/)
